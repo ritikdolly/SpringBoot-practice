@@ -16,6 +16,6 @@ public class Student {
     @GeneratedValue(strategy = GenerationType.AUTO)
     private int id;
     private String name;
-    private  int marks;
+    private  double marks;
 
 }
